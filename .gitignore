@@ -1,0 +1,107 @@
+# Общие настройки Visual Studio
+.vs/
+*.user
+*.userosscache
+*.suo
+*.userprefs
+
+# Результаты сборки
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+
+# Файлы пакетов NuGet
+packages/
+*.nupkg
+project.lock.json
+project.assets.json
+
+# Настройки VS Code
+.vscode/
+
+# Файлы резервных копий
+*.bak
+*.old
+*.orig
+
+# Файлы базы данных SQL Server
+*.mdf
+*.ldf
+
+# Файлы логов
+*.log
+*.tmp
+*.temp
+
+# Файлы пользовательских настроек
+*.settings
+*.userprefs
+
+# Файлы, создаваемые ReSharper
+_ReSharper*/
+*.ReSharper.user
+*.ReSharper
+
+# Файлы, создаваемые Visual Studio Code
+.vscode/
+
+# Настройки IDE
+*.ide/
+*.idea/
+
+# Временные файлы
+*~
+*.swp
+*.swo
+
+# Файлы тестового покрытия
+*.coverage
+*.coveragexml
+
+# Публикуемые файлы
+Publish/
+publish/
+
+# Файлы, создаваемые Setup проектами
+*.msi
+*.exe
+*.pdb
+
+# Файлы, создаваемые ClickOnce
+*.application
+*.publish
+
+# Файлы, создаваемые InstallShield
+*.ism
+*.ism.user
+
+# Файлы, создаваемые WiX
+*.wixobj
+*.wixpdb
+*.wixlib
+
+# Файлы, создаваемые Git
+.git/
+.gitignore
+.gitattributes
+
+# Файлы, создаваемые GitHub
+.github/
+
+# Файлы, создаваемые Azure
+.azure/
+
+# Файлы, создаваемые Docker
+.dockerignore
+Dockerfile
+docker-compose.yml
+docker-compose.*.yml
+
+# Файлы, создаваемые Kubernetes
+*.yaml
+*.yml
+
+# Файлы, создаваемые Helm
+charts/
+requirements.lock
